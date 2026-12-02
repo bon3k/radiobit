@@ -53,10 +53,10 @@
 
         </div>
 
-        <!-- 🔹 VIDEO -->
+        <!-- VIDEO -->
         <video id="player" controls></video>
 
-        <!-- 🔹 AUDIO -->
+        <!-- AUDIO -->
         <audio id="audio" controls></audio>
 
     </div>
@@ -71,7 +71,7 @@ let video = document.getElementById("player");
 let playlist = [];
 let index = -1;
 
-// 🔹 construir playlist desde data-path (FIABLE)
+// construir playlist desde data-path
 document.querySelectorAll(".track").forEach(el => {
     playlist.push(el.dataset.path);
 
@@ -139,11 +139,11 @@ function prev() {
     }
 }
 
-// 🔹 autoplay siguiente
+// autoplay siguiente
 audio.onended = () => next();
 video.onended = () => next();
 
-// 🔹 estado inicial limpio
+// estado inicial limpio
 video.style.display = "none";
 audio.style.display = "block";
 
