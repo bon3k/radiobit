@@ -17,8 +17,10 @@
     {% if not item.is_dir and item.name.endswith(('.mp3','.wav','.flac','.ogg','.aac','.m4a','.mp4','.webm','.ogv','.mkv')) %}
         <div class="list-group-item track" data-path="{{ item.path }}">
             {% if item.name.endswith(('.mp4','.webm','.ogv','.mkv')) %}
-                🎬            {% else %}
-                🎵            {% endif %}
+                🎬
+            {% else %}
+                🎵
+            {% endif %}
             {{ item.name }}
         </div>
     {% endif %}
@@ -31,7 +33,7 @@
 
     <div class="player-bar-inner">
 
-        <div class="d-flex align-items-center mb-2" id="player-top">
+        <div class="player-info" id="player-top">
 
             <div class="controls left mr-3">
                 <button onclick="prev()" class="btn btn-purple">
@@ -51,10 +53,10 @@
 
         </div>
 
-        <!-- VIDEO -->
+        <!-- 🔹 VIDEO -->
         <video id="player" controls></video>
 
-        <!-- AUDIO -->
+        <!-- 🔹 AUDIO -->
         <audio id="audio" controls></audio>
 
     </div>
@@ -69,7 +71,7 @@ let video = document.getElementById("player");
 let playlist = [];
 let index = -1;
 
-// construir playlist desde data-path
+// 🔹 construir playlist desde data-path (FIABLE)
 document.querySelectorAll(".track").forEach(el => {
     playlist.push(el.dataset.path);
 
@@ -137,11 +139,11 @@ function prev() {
     }
 }
 
-// autoplay siguiente
+// 🔹 autoplay siguiente
 audio.onended = () => next();
 video.onended = () => next();
 
-// estado inicial limpio
+// 🔹 estado inicial limpio
 video.style.display = "none";
 audio.style.display = "block";
 
@@ -149,4 +151,3 @@ audio.style.display = "block";
 
 </body>
 </html>
-

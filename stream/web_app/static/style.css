@@ -1,59 +1,60 @@
 body {
-    background-color: #1e1e1e;  /* Gris oscuro */
-    color: grey;  /* Texto gris ruta directorios */
-    font-family: Arial, sans-serif;  /* Fuente legible */
+    background-color: #10151e;
+    color: #b0bac8;
+    font-family: Arial, sans-serif;
 }
 
 h1 {
-    color: #ffffff;  /* Hacer el título blanco */
+    color: #ffffff;
     margin-bottom: 30px;
 }
 
 table th, table td {
-    color: white;  /* Colocar el texto de las tablas en blanco */
+    color: #e0e6ef;
 }
 
 a {
-    color: #0099ff;  /* Enlaces en azul para destacarlos */
+    color: #4da3e6;
 }
 
 a:hover {
-    color: #66ccff;  /* Cambiar color del enlace al pasar el mouse */
+    color: #80caff;
 }
 
 input[type="text"], .form-control {
-    background-color: #2b2b2b; /* Color oscuro similar al fondo */
-    color: grey; /* Texto gris selector de archivos */
-    border: 1px solid #444; /* Borde */
+    background-color: #10151e;
+    color: #d0d8e4;
+    border: 1px solid #354254;
 }
 
 .input-group-text {
-    background-color: #2b2b2b; /* Color oscuro */
-    color: white; /* Texto blanco */
-    border: 1px solid #444; /* Borde */
+    background-color: #171d27;
+    color: #e0e6ef;
+    border: 1px solid #354254;
 }
 
 .list-group-item {
-    background-color: #2b2b2b; /* Coincide con el fondo oscuro */
-    color: white; /* Texto blanco */
-    border: 1px solid #444; /* Borde */
+    background-color: #10151e;
+    color: #e0e6ef;
+    border: 1px solid #242e3c;
 }
 
 .list-group-item a {
-    color: lightgrey; /* Mantiene los enlaces en gris claro */
+    color: #c0cad8;
 }
 
 .list-group-item a:hover {
-    color: #66ccff; /* Color más claro al pasar el mouse */
+    color: #80caff;
 }
 
 .btn-purple {
-    background-color: #6f42c1; /* tono morado bootstrap-ish */
+    background-color: #6f42c1;
     color: white;
     border: none;
 }
+
 .btn-purple:hover {
-    background-color: #5a32a3; /* un poco más oscuro al hover */
+    background-color: #5a32a3;
     color: white;
 }
 
@@ -72,7 +73,7 @@ input[type="text"], .form-control {
 }
 
 .track:hover {
-    background-color: #333;
+    background-color: #242e3c;
 }
 
 /* CONTENEDOR PRINCIPAL CENTRADO */
@@ -82,12 +83,13 @@ input[type="text"], .form-control {
     left: 0;
     width: 100%;
     box-sizing: border-box;
-    background-color: #2b2b2b;
-    border-top: 1px solid #444;
-    padding: 15px;
+    background-color: #171d27;
+    border-top: 1px solid #354254;
+    padding: 25px;
+    padding-bottom: 45px;
 
     display: flex;
-    justify-content: center;   /* centra el bloque interno */
+    justify-content: center;
 }
 
 /* CONTENIDO INTERNO CENTRADO */
@@ -97,14 +99,14 @@ input[type="text"], .form-control {
     flex-direction: column;
 }
 
-/* texto */
+/* TEXTO */
 #now-playing {
-    color: lightgrey;
-    margin-bottom: 5px;
-    margin-left: 40px;
+    color: #c0cad8;
+    margin-bottom: 0;
+    margin-left: 0;
 }
 
-/* media */
+/* MEDIA */
 .player-bar video {
     width: 100%;
     display: block;
@@ -117,16 +119,26 @@ input[type="text"], .form-control {
     display: block;
 }
 
-/* controles */
+/* CONTROLES */
 .controls {
     display: flex;
     gap: 10px;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    margin-left: 40px;
+    margin-left: 10px;
 }
 
-/* alineaciones */
+/* CONTENEDOR DE CONTROLES Y TEXTO */
+.player-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ESPACIO ENTRE CONTROLES Y VIDEO */
+#player-top {
+    margin-bottom: 20px;
+}
+
+/* ALINEACIONES */
 .controls.left {
     justify-content: flex-start;
 }
@@ -142,21 +154,21 @@ input[type="text"], .form-control {
 /* --- DARK MODE FIX (Bootstrap override) --- */
 
 .card {
-    background-color: #2b2b2b;
-    color: white;
-    border: 1px solid #444;
+    background-color: #171d27;
+    color: #e0e6ef;
+    border: 1px solid #354254;
 }
 
 .card h5 {
-    color: white;
+    color: #ffffff;
 }
 
 .input-group .form-control {
-    background-color: #2b2b2b;
-    color: lightgrey;
-    border: 1px solid #444;
+    background-color: #10151e;
+    color: #d0d8e4;
+    border: 1px solid #354254;
 }
 
 .input-group .btn {
-    border: 1px solid #444;
+    border: 1px solid #354254;
 }
